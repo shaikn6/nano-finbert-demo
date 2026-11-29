@@ -4,3 +4,13 @@ Earlier freeze files are not edited; hashes in them describe the files at freeze
 The Space's tests were re-run after these edits on the Space's pinned library versions.
 Files changed: eval/fresh_sets.py, eval/neg_bias_eval.py, eval/official.py (variable renames, one lambda to def).
 The scoring outputs and per-row score files are unchanged.
+
+# CURRENT HASHES of frozen files changed by lint-only edits (the old freeze files are not edited).
+# A test accepts such a file only if its hash is the freeze record's hash or the hash on a line below.
+# Format: sha256, two spaces, path.
+# eval/official.py: the report script: a loop variable and a lambda were renamed or written as def
+# eval/neg_bias_eval.py: a variable named l was renamed
+7cc932751fb4cc28a2d8fbe484635eb582e04dd5ab325d41e08720d50f88ea1d  eval/official.py
+f2616c780afab7522d943508298a381eeceba65b15dbb5f85a4fd8c043ac80f7  eval/neg_bias_eval.py
+
+# ---- upload record: the lines above were committed to 9mark9/push10-scratch (nano-finbert-demo/2026-11-29_lint_edits_note.txt) as commit 799c609acb83e9f89a18ff64a9ba9f3b12334a0c at 2026-11-29T05:19:43Z, before the tests were changed to read them.
