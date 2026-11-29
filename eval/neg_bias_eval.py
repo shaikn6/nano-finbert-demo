@@ -51,7 +51,7 @@ def phrasebank(agree="AllAgree"):  # AllAgree, 75Agree, 66Agree or 50Agree
 
     z = zipfile.ZipFile(hf_hub_download("takala/financial_phrasebank", "data/FinancialPhraseBank-v1.0.zip", repo_type="dataset", revision=PB_REV))
     name = [x for x in z.namelist() if x.endswith(f"Sentences_{agree}.txt") and not x.startswith("__MACOSX")][0]
-    rows = [l.rsplit("@", 1) for l in z.read(name).decode("latin-1").splitlines() if "@" in l]
+    rows = [lab.rsplit("@", 1) for lab in z.read(name).decode("latin-1").splitlines() if "@" in lab]
     return [t.strip() for t, _ in rows], [s.strip() for _, s in rows]
 
 def phrasebank_split():
@@ -90,7 +90,7 @@ def sentfin(split="test"):
         hid = json.loads(r["metadata"])["headline_id"]
         by.setdefault(hid, (r["sentence1"], set()))[1].add(r["labels"])
     keep = [(t, next(iter(ls))) for t, ls in by.values() if len(ls) == 1]
-    return [t for t, _ in keep], [l for _, l in keep]
+    return [t for t, _ in keep], [lab for _, lab in keep]
 
 VAL = ['val_pb', 'val_tw', 'val_jb', 'val_sf']
 TEST = ['test_pb', 'test_tw', 'test_jb', 'test_sf']
@@ -114,9 +114,9 @@ def load_sets(emit):
     held = {norm(t) for name in TEST for t in sets[name][0]}
     for name in VAL:
         x, y = sets[name]
-        keep = [(t, l) for t, l in zip(x, y) if norm(t) not in held]
+        keep = [(t, lab) for t, lab in zip(x, y) if norm(t) not in held]
         emit(f'{name}: dropped {len(x) - len(keep)} validation/test overlaps')
-        sets[name] = [t for t, _ in keep], [l for _, l in keep]
+        sets[name] = [t for t, _ in keep], [lab for _, lab in keep]
     return sets
 
 
@@ -168,7 +168,9 @@ def matrix(gold, pred):
 
 def metrics(cm):
     tp = np.diag(cm).astype(float)
-    div = lambda a, b: np.divide(a, b, out=np.zeros_like(a, dtype=float), where=b != 0)
+    def div(a, b):
+        return np.divide(a, b, out=np.zeros_like(a, dtype=float), where=b != 0)
+
     p, r = div(tp, cm.sum(0)), div(tp, cm.sum(1))
     f = div(2 * tp, cm.sum(0) + cm.sum(1))
     return np.array([tp.sum() / cm.sum() if cm.sum() else 0., f.mean(), r[0], p[0]]), p, r, f
@@ -194,8 +196,8 @@ def report(gold, pred, confidence):
     ece = sum(np.mean(bins == b) * abs(correct[bins == b].mean() - confidence[bins == b].mean())
               for b in range(15) if np.any(bins == b))
     return dict(n=len(gold), negative_support=int(cm[0].sum()), **dict(zip(KEYS, values.tolist())),
-                per_class={l: dict(precision=float(p[i]), recall=float(r[i]), f1=float(f[i]),
-                                   support=int(cm[i].sum())) for i, l in enumerate(LABELS)},
+                per_class={lab: dict(precision=float(p[i]), recall=float(r[i]), f1=float(f[i]),
+                                   support=int(cm[i].sum())) for i, lab in enumerate(LABELS)},
                 confusion_matrix=cm.tolist(), abstain_coverage=float(kept.mean()),
                 abstain_accuracy=float(correct[kept].mean()) if kept.any() else None, ece=float(ece))
 
@@ -226,12 +228,12 @@ def analyze(paths, out_path, temperatures=None):
         labels = {int(k): v.lower() for k, v in data['id2label'].items()}
         if not np.isfinite(temp) or temp <= 0 or sorted(labels) != [0, 1, 2] or set(labels.values()) != set(LABELS):
             raise ValueError('Invalid temperature or id2label')
-        neg = next(i for i, l in labels.items() if l == 'negative')
+        neg = next(i for i, lab in labels.items() if lab == 'negative')
         to_canonical = np.array([LABELS.index(labels[i]) for i in range(3)])
         sets = {}
         for name in VAL + TEST:
             s = data['sets'][name]
-            gold = np.array([LABELS.index(l) for l in s['gold']])
+            gold = np.array([LABELS.index(lab) for lab in s['gold']])
             z = np.asarray(s['logits'], dtype=float) / temp
             if len(gold) == 0 or z.shape != (len(gold), 3) or len(s.get("text", s.get("text_sha1", []))) != len(gold) or not np.isfinite(z).all():
                 raise ValueError(f'{name}: expected nonempty, aligned rows with finite 3-column logits')

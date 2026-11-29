@@ -34,7 +34,7 @@ def report(eval_dir=EVAL):
     rows = split["rows"]
     index = np.array([r["fresh_index"] for r in rows])
     gold = np.array([LABELS.index(r["label"]) for r in rows])
-    out = dict(source=split["source"], n=len(rows), labels={l: int((gold == i).sum()) for i, l in enumerate(LABELS)},
+    out = dict(source=split["source"], n=len(rows), labels={lab: int((gold == i).sum()) for i, lab in enumerate(LABELS)},
                models={})
     for short in MODELS:
         data = json.loads((Path(eval_dir) / "scores" / "fresh" / f"{short}.json").read_text())

@@ -112,10 +112,10 @@ def build(out_dir, emit=print):
 
     Path(out_dir).mkdir(parents=True, exist_ok=True)
     for name, data in sets.items():
-        body = "".join(json.dumps({"text": t, "label": l}, ensure_ascii=False, sort_keys=True) + "\n"
-                       for t, l in data).encode("utf-8")
+        body = "".join(json.dumps({"text": t, "label": lab}, ensure_ascii=False, sort_keys=True) + "\n"
+                       for t, lab in data).encode("utf-8")
         (Path(out_dir) / f"{name}.jsonl").write_bytes(body)
-        counts = {l: sum(x == l for _, x in data) for l in LABELS}
+        counts = {lab: sum(x == lab for _, x in data) for lab in LABELS}
         emit(f"FROZEN {name} n={len(data)} bytes={len(body)} sha256={hashlib.sha256(body).hexdigest()} labels={counts}")
     return sets
 
