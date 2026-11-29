@@ -13,7 +13,8 @@ three and MiniLM beats ProsusAI/finbert and finbert-tone (not distilroberta-fin)
 SemEval-2017 headlines both app models score below ProsusAI/finbert (−8.1 and −6.8
 points, unadjusted p 0.011 and 0.033), but both differences are
 not significant after Holm correction (adjusted p 0.31 and 0.60). The app models show no
-measured advantage on SemEval, and no significant loss either.
+significant advantage over ProsusAI/finbert on SemEval, and no significant loss either. Both score above
+finbert-tone there (+8.5 and +9.8 points), but not significantly after Holm correction (adjusted p 0.36 and 0.19).
 
 Paste a sentence (Single tab) or one headline per line (Batch tab) and read the
 probabilities from whichever model is selected:
@@ -28,7 +29,9 @@ the median of warm calls.
 Both are fine-tuned on the same v3 data mix: Financial PhraseBank, finance tweets
 and press-release headlines. The UI **abstains** below 70% top-class confidence
 or when the input does not look like ordinary text, and flags very short, very
-long and flat-probability inputs. Displayed confidence is capped at ">99%".
+long and flat-probability inputs. The ordinary-text check only catches mostly-symbol strings, very long
+tokens and heavy repetition; random letter strings pass it, so such input is judged by confidence alone
+("asdkj qwpoe zxmcn !!!!": MiniLM abstained at 47.8%, DeBERTa-large said neutral at 87%, checked 2026-11-29). Displayed confidence is capped at ">99%".
 
 ## What was measured
 
