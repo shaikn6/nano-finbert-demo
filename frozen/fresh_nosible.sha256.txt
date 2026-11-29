@@ -1,0 +1,10 @@
+name: fresh_nosible
+sha256: cd21bcca9fd7f31015e4c1970eaca6848d97b617b6de23a931fa2f834d1d0528
+bytes: 606004
+rows: 2000
+labels: negative 479, neutral 929, positive 592
+source: NOSIBLE/financial-sentiment@9bd8206a729ccd64fa259f0368f0b4025bb472af (machine-labelled news snippets)
+rule: snippets of at most 60 words; the 8,000-row seed-42 sample a rejected training run tried and any overlap removed; 2,000 drawn with random.Random(2026)
+built_by: eval/fresh_sets.py build (HF Jobs cpu-upgrade, python:3.10-slim, no model loaded)
+frozen_utc: 2026-11-25T05:01:50Z
+scored: not yet scored by any model at the time this file was written

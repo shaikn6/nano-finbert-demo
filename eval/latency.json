@@ -1,0 +1,22 @@
+{
+  "hardware": "cpu-basic (HF Jobs, 2 vCPU)",
+  "torch_threads": 2,
+  "versions": {
+    "python": "3.10.22",
+    "torch": "2.14.0+cpu",
+    "transformers": "4.46.3"
+  },
+  "models": {
+    "9mark9/finbert-minilm-sentiment": {
+      "median_ms": 13.55553837493062,
+      "p90_ms": 14.959887880831957,
+      "n": 50
+    },
+    "9mark9/finbert-deberta-large-sentiment": {
+      "median_ms": 367.0894103124738,
+      "p90_ms": 423.23908526450396,
+      "n": 50
+    }
+  }
+}
+

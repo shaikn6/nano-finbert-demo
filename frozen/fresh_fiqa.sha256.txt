@@ -1,0 +1,10 @@
+name: fresh_fiqa
+sha256: 5a86e4acb882938b3cb93dd1c6ab6dfe48fac27982a2ae7d5f66a64b1c3ee307
+bytes: 120387
+rows: 1110
+labels: negative 344, neutral 82, positive 684
+source: pauri32/fiqa-2018@74b7dd5d4fc61e0fa5d979bef2c53111ea69c58a (FiQA 2018 task 1, train+validation+test pooled)
+rule: sentiment_score < -0.1 negative, -0.1 <= score < 0.1 neutral, >= 0.1 positive; one row per sentence, only if all its targets agree; overlap with training/eval text removed
+built_by: eval/fresh_sets.py build (HF Jobs cpu-upgrade, python:3.10-slim, no model loaded)
+frozen_utc: 2026-11-25T05:01:50Z
+scored: not yet scored by any model at the time this file was written

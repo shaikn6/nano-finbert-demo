@@ -1,0 +1,10 @@
+name: fresh_semeval
+sha256: 5bc4276e52ea98a55d051d6a89e6186bc036ed2f01c8a10b1e47853f6f2bc4c7
+bytes: 21741
+rows: 234
+labels: negative 104, neutral 28, positive 102
+source: ChanceFocus/flare-tsa@05c15be15d4fbfb54018d443d345a82f9a42dd73 (SemEval-2017 task 5 headlines)
+rule: same score cut as fresh_fiqa; 14 mixed-label sentences and 168 sentences overlapping FiQA/SEntFiN/training text removed
+built_by: eval/fresh_sets.py build (HF Jobs cpu-upgrade, python:3.10-slim, no model loaded)
+frozen_utc: 2026-11-25T05:01:50Z
+scored: not yet scored by any model at the time this file was written

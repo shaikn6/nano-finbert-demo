@@ -1,0 +1,57 @@
+{
+  "source": "ChanceFocus/flare-fiqasa@77696e4f87987a8de5f61a41fb67e8245e7c0804 data/test-00000-of-00001-faca082021057ac8.parquet (FiQA-SA test split as used by the FLARE/FinBen benchmark)",
+  "n": 235,
+  "labels": {
+    "negative": 76,
+    "neutral": 18,
+    "positive": 141
+  },
+  "models": {
+    "minilm": {
+      "accuracy": 0.5914893617021276,
+      "accuracy_ci": [
+        0.5276602796074689,
+        0.6523754654487148
+      ],
+      "macro_f1": 0.5356733031749189,
+      "weighted_f1": 0.6598354543646848
+    },
+    "deberta": {
+      "accuracy": 0.6595744680851063,
+      "accuracy_ci": [
+        0.5968584291648051,
+        0.7171574052355153
+      ],
+      "macro_f1": 0.6046371665500839,
+      "weighted_f1": 0.7283819059538709
+    },
+    "prosusai_finbert": {
+      "accuracy": 0.5574468085106383,
+      "accuracy_ci": [
+        0.4935251918060184,
+        0.619520508578097
+      ],
+      "macro_f1": 0.5299501214037668,
+      "weighted_f1": 0.640233439069558
+    },
+    "finbert_tone": {
+      "accuracy": 0.39574468085106385,
+      "accuracy_ci": [
+        0.3353817913047477,
+        0.4594611968870429
+      ],
+      "macro_f1": 0.3819025217647565,
+      "weighted_f1": 0.49115012951369985
+    },
+    "distilroberta_fin": {
+      "accuracy": 0.5234042553191489,
+      "accuracy_ci": [
+        0.4596854138435483,
+        0.5863702418684987
+      ],
+      "macro_f1": 0.49471021283323885,
+      "weighted_f1": 0.5958847311988882
+    }
+  },
+  "label_agreement": 232
+}

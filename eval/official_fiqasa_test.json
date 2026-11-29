@@ -1,0 +1,1182 @@
+{
+ "source": "ChanceFocus/flare-fiqasa@77696e4f87987a8de5f61a41fb67e8245e7c0804 data/test-00000-of-00001-faca082021057ac8.parquet (FiQA-SA test split as used by the FLARE/FinBen benchmark)",
+ "match_rule": "each test row's text matched to a fresh_fiqa row by the letters-and-digits key in eval/fresh_sets.py; label is the split's own 'answer' field",
+ "built_by": "HF Jobs cpu-upgrade, python:3.10-slim, no model loaded; fresh sets rebuilt and their three sha256 values checked first",
+ "rows": [
+  {
+   "id": "fiqasa938",
+   "fresh_index": 413,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa939",
+   "fresh_index": 1013,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa940",
+   "fresh_index": 64,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa941",
+   "fresh_index": 1007,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa942",
+   "fresh_index": 252,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa943",
+   "fresh_index": 185,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa944",
+   "fresh_index": 811,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa945",
+   "fresh_index": 431,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa946",
+   "fresh_index": 988,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa947",
+   "fresh_index": 1008,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa948",
+   "fresh_index": 869,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa949",
+   "fresh_index": 1063,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa950",
+   "fresh_index": 487,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa951",
+   "fresh_index": 522,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa952",
+   "fresh_index": 1006,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa953",
+   "fresh_index": 196,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa954",
+   "fresh_index": 835,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa955",
+   "fresh_index": 865,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa956",
+   "fresh_index": 247,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa957",
+   "fresh_index": 735,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa958",
+   "fresh_index": 679,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa959",
+   "fresh_index": 551,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa960",
+   "fresh_index": 147,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa961",
+   "fresh_index": 102,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa962",
+   "fresh_index": 407,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa963",
+   "fresh_index": 320,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa964",
+   "fresh_index": 1012,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa965",
+   "fresh_index": 620,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa966",
+   "fresh_index": 652,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa967",
+   "fresh_index": 670,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa968",
+   "fresh_index": 292,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa969",
+   "fresh_index": 842,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa970",
+   "fresh_index": 1003,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa971",
+   "fresh_index": 934,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa972",
+   "fresh_index": 935,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa973",
+   "fresh_index": 915,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa974",
+   "fresh_index": 1026,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa975",
+   "fresh_index": 468,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa976",
+   "fresh_index": 712,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa977",
+   "fresh_index": 300,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa978",
+   "fresh_index": 1029,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa979",
+   "fresh_index": 363,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa980",
+   "fresh_index": 880,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa981",
+   "fresh_index": 45,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa982",
+   "fresh_index": 58,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa983",
+   "fresh_index": 731,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa984",
+   "fresh_index": 451,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa985",
+   "fresh_index": 726,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa986",
+   "fresh_index": 848,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa987",
+   "fresh_index": 213,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa988",
+   "fresh_index": 268,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa989",
+   "fresh_index": 961,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa990",
+   "fresh_index": 550,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa991",
+   "fresh_index": 208,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa992",
+   "fresh_index": 1044,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa993",
+   "fresh_index": 141,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa994",
+   "fresh_index": 937,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa995",
+   "fresh_index": 754,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa996",
+   "fresh_index": 102,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa997",
+   "fresh_index": 772,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa998",
+   "fresh_index": 154,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa999",
+   "fresh_index": 276,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1000",
+   "fresh_index": 772,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1001",
+   "fresh_index": 334,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1002",
+   "fresh_index": 125,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1003",
+   "fresh_index": 1070,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1004",
+   "fresh_index": 719,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1005",
+   "fresh_index": 592,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1006",
+   "fresh_index": 190,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1007",
+   "fresh_index": 965,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1008",
+   "fresh_index": 902,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1009",
+   "fresh_index": 97,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1010",
+   "fresh_index": 755,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1011",
+   "fresh_index": 12,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1012",
+   "fresh_index": 221,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1013",
+   "fresh_index": 322,
+   "label": "negative"
+  },
+  {
+   "id": "fiqasa1014",
+   "fresh_index": 55,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1015",
+   "fresh_index": 1069,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1016",
+   "fresh_index": 673,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1017",
+   "fresh_index": 577,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1018",
+   "fresh_index": 453,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1019",
+   "fresh_index": 849,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1020",
+   "fresh_index": 995,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1021",
+   "fresh_index": 502,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1022",
+   "fresh_index": 524,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1023",
+   "fresh_index": 306,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1024",
+   "fresh_index": 365,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1025",
+   "fresh_index": 341,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1026",
+   "fresh_index": 406,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1027",
+   "fresh_index": 246,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1028",
+   "fresh_index": 729,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1029",
+   "fresh_index": 739,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1030",
+   "fresh_index": 913,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1031",
+   "fresh_index": 72,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1032",
+   "fresh_index": 969,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1033",
+   "fresh_index": 517,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1034",
+   "fresh_index": 367,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1035",
+   "fresh_index": 310,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1036",
+   "fresh_index": 505,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1037",
+   "fresh_index": 621,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1038",
+   "fresh_index": 376,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1039",
+   "fresh_index": 360,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1040",
+   "fresh_index": 747,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1041",
+   "fresh_index": 139,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1042",
+   "fresh_index": 713,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1043",
+   "fresh_index": 284,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1044",
+   "fresh_index": 625,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1045",
+   "fresh_index": 417,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1046",
+   "fresh_index": 509,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1047",
+   "fresh_index": 1097,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1048",
+   "fresh_index": 463,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1049",
+   "fresh_index": 191,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1050",
+   "fresh_index": 215,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1051",
+   "fresh_index": 533,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1052",
+   "fresh_index": 895,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1053",
+   "fresh_index": 944,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1054",
+   "fresh_index": 459,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1055",
+   "fresh_index": 371,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1056",
+   "fresh_index": 95,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1057",
+   "fresh_index": 151,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1058",
+   "fresh_index": 611,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1059",
+   "fresh_index": 717,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1060",
+   "fresh_index": 462,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1061",
+   "fresh_index": 326,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1062",
+   "fresh_index": 501,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1063",
+   "fresh_index": 315,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1064",
+   "fresh_index": 158,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1065",
+   "fresh_index": 798,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1066",
+   "fresh_index": 31,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1067",
+   "fresh_index": 1043,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1068",
+   "fresh_index": 626,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1069",
+   "fresh_index": 816,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1070",
+   "fresh_index": 823,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1071",
+   "fresh_index": 634,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1072",
+   "fresh_index": 929,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1073",
+   "fresh_index": 829,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1074",
+   "fresh_index": 92,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1075",
+   "fresh_index": 649,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1076",
+   "fresh_index": 122,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1077",
+   "fresh_index": 194,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1078",
+   "fresh_index": 5,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1079",
+   "fresh_index": 818,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1080",
+   "fresh_index": 123,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1081",
+   "fresh_index": 606,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1082",
+   "fresh_index": 699,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1083",
+   "fresh_index": 150,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1084",
+   "fresh_index": 405,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1085",
+   "fresh_index": 170,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1086",
+   "fresh_index": 34,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1087",
+   "fresh_index": 766,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1088",
+   "fresh_index": 741,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1089",
+   "fresh_index": 82,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1090",
+   "fresh_index": 361,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1091",
+   "fresh_index": 868,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1092",
+   "fresh_index": 820,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1093",
+   "fresh_index": 393,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1094",
+   "fresh_index": 318,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1095",
+   "fresh_index": 532,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1096",
+   "fresh_index": 264,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1097",
+   "fresh_index": 858,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1098",
+   "fresh_index": 503,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1099",
+   "fresh_index": 664,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1100",
+   "fresh_index": 352,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1101",
+   "fresh_index": 624,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1102",
+   "fresh_index": 863,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1103",
+   "fresh_index": 184,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1104",
+   "fresh_index": 774,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1105",
+   "fresh_index": 793,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1106",
+   "fresh_index": 201,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1107",
+   "fresh_index": 1067,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1108",
+   "fresh_index": 901,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1109",
+   "fresh_index": 316,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1110",
+   "fresh_index": 1009,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1111",
+   "fresh_index": 75,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1112",
+   "fresh_index": 545,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1113",
+   "fresh_index": 805,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1114",
+   "fresh_index": 1096,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1115",
+   "fresh_index": 883,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1116",
+   "fresh_index": 973,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1117",
+   "fresh_index": 701,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1118",
+   "fresh_index": 538,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1119",
+   "fresh_index": 77,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1120",
+   "fresh_index": 589,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1121",
+   "fresh_index": 256,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1122",
+   "fresh_index": 631,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1123",
+   "fresh_index": 566,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1124",
+   "fresh_index": 700,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1125",
+   "fresh_index": 15,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1126",
+   "fresh_index": 609,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1127",
+   "fresh_index": 143,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1128",
+   "fresh_index": 1025,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1129",
+   "fresh_index": 1079,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1130",
+   "fresh_index": 612,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1131",
+   "fresh_index": 49,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1132",
+   "fresh_index": 19,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1133",
+   "fresh_index": 617,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1134",
+   "fresh_index": 843,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1135",
+   "fresh_index": 164,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1136",
+   "fresh_index": 1036,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1137",
+   "fresh_index": 795,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1138",
+   "fresh_index": 180,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1139",
+   "fresh_index": 109,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1140",
+   "fresh_index": 833,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1141",
+   "fresh_index": 892,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1142",
+   "fresh_index": 803,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1143",
+   "fresh_index": 498,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1144",
+   "fresh_index": 489,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1145",
+   "fresh_index": 359,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1146",
+   "fresh_index": 21,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1147",
+   "fresh_index": 38,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1148",
+   "fresh_index": 635,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1149",
+   "fresh_index": 53,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1150",
+   "fresh_index": 982,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1151",
+   "fresh_index": 736,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1152",
+   "fresh_index": 212,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1153",
+   "fresh_index": 951,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1154",
+   "fresh_index": 142,
+   "label": "positive"
+  },
+  {
+   "id": "fiqasa1155",
+   "fresh_index": 565,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1156",
+   "fresh_index": 1084,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1157",
+   "fresh_index": 796,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1158",
+   "fresh_index": 976,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1159",
+   "fresh_index": 216,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1160",
+   "fresh_index": 1028,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1161",
+   "fresh_index": 1072,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1162",
+   "fresh_index": 1055,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1163",
+   "fresh_index": 783,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1164",
+   "fresh_index": 227,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1165",
+   "fresh_index": 1002,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1166",
+   "fresh_index": 408,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1167",
+   "fresh_index": 587,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1168",
+   "fresh_index": 1078,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1169",
+   "fresh_index": 1107,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1170",
+   "fresh_index": 974,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1171",
+   "fresh_index": 1001,
+   "label": "neutral"
+  },
+  {
+   "id": "fiqasa1172",
+   "fresh_index": 1048,
+   "label": "neutral"
+  }
+ ]
+}

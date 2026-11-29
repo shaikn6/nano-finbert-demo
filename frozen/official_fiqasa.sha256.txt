@@ -1,0 +1,13 @@
+name: official_fiqasa
+data: eval/official_fiqasa_test.json
+sha256: b406519f48f45fd4fd0bd3770c8d2e12c696c68307ee691a23850eeac8aea142
+bytes: 18758
+rows: 235 (233 distinct fresh_fiqa sentences; 2 sentences appear twice in the split)
+labels: negative 76, neutral 18, positive 141 (the split's own 'answer' field)
+source: ChanceFocus/flare-fiqasa@77696e4f87987a8de5f61a41fb67e8245e7c0804, test split
+scoring_code: eval/official.py sha256 daad96aaf482cd152f6b9c7d3cc355f7547659c8552da9f4d9ec5de06fd9260e
+helpers: eval/neg_bias_eval.py sha256 a813d88f6c96234e19c8f3c06cd402a2c58cedc8b3f57b2fd38048d8953325c0 (matrix, metrics, LABELS)
+status: re-slice of the already scored fresh_fiqa set; no model is run; stored logits are reused once
+frozen_utc: 2026-11-25T09:49:10Z
+scored: not yet computed at the time this file was written
+scratch_commit: 9mark9/push10-scratch@7fbf9f1f18880b06b47d84dd64c96318b24f69cc (nano-finbert-demo/official_fiqasa.sha256.txt, the lines above), committed 2026-11-25T09:49:10Z, before eval/official.py was first run
