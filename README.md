@@ -58,9 +58,11 @@ PhraseBank (all agreement levels), the tweet or Jean-Baptiste files, any SEntFiN
 earlier fresh set, or the 8,000 NOSIBLE rows a rejected training run tried was removed
 (168 SemEval headlines; no FiQA sentence).
 
-Scores use the Space's pinned libraries (Python 3.10, torch 2.14.0 CPU, transformers
-4.46.3), model weights at pinned commits, a 256-token limit, HF Jobs CPU. Accuracy has a
-Wilson 95% interval; macro-F1 follows it.
+The scores below were measured on torch 2.14.0 CPU, transformers 4.46.3 (Python 3.10),
+model weights at pinned commits, a 256-token limit, HF Jobs CPU. Accuracy has a Wilson
+95% interval; macro-F1 follows it. The live Space now runs torch 2.15.0 / transformers
+5.24.1 (updated to clear security advisories), so its predictions can differ slightly
+from this table — see the rerun note below.
 
 <!-- BEGIN accuracy -->
 | Set | Status | n | MiniLM 33M | DeBERTa-large 435M | ProsusAI/finbert | finbert-tone | distilroberta-fin |
@@ -100,7 +102,9 @@ Accuracy difference (first minus second model, points) with paired bootstrap 95%
 Rerun check: DeBERTa-large rescored at its pinned commit (`72631d9`) reproduced every
 stored logit, gold label and text hash on all eight tuned and validation slices. The same
 check for MiniLM and ProsusAI/finbert is not done yet. The DeBERTa model card reports
-~89.5% on tweets under transformers 5.x; this Space stays on 4.x.
+~89.5% on tweets under transformers 5.x. This Space now runs transformers 5.24.1; tweet
+accuracy has not been re-measured on 5.24.1, but an earlier 5.x run gave ~89.5%, below the
+90.16% measured on 4.46.3 above.
 
 ### Official benchmark split (FLARE FiQA-SA test)
 
