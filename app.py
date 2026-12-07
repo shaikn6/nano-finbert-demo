@@ -94,6 +94,9 @@ _NON_TEXT_ABSTAIN = "**Abstain — not ordinary text.**"
 
 
 def _pct(p):
+    if p < _ABSTAIN_THRESHOLD:
+        # Truncate, not round, so a probability just under 70% never prints as "70%, below 70%".
+        return f"{int(p * 1000) / 10:.1f}%"
     return ">99%" if p >= 0.995 else f"{p:.0%}"
 
 
@@ -143,8 +146,7 @@ def _decide(
         return f"{_NON_TEXT_ABSTAIN} No label or confidence is shown for this input." + drift
     if prob < _ABSTAIN_THRESHOLD:
         return (
-            # Truncate, not round, so a probability just under 70% never prints as "70%, below 70%".
-            f"**Abstain — low confidence.** Top class *{label}* at {int(prob * 1000) / 10:.1f}%, "
+            f"**Abstain — low confidence.** Top class *{label}* at {_pct(prob)}, "
             f"below the {_ABSTAIN_THRESHOLD:.0%} confidence threshold." + drift
         )
     return f"**{label}** · confidence {_pct(prob)}" + drift
