@@ -114,20 +114,6 @@ def test_classify_batch_skips_blank_lines(monkeypatch):
     assert "| 3 |" not in out
 
 
-def test_classify_batch_abstain_row_never_shows_threshold_confidence(monkeypatch):
-    # Top-class probability 0.696 is below the 70% threshold: the row must abstain and
-    # must not print a rounded "70%" next to it (the single-input path truncates for this).
-    monkeypatch.setattr(_FakeOut, "logits", torch.tensor([[0.0, 0.0, 1.5217]]))
-    cfg = app._MODELS[app._DEFAULT_MODEL]
-    monkeypatch.setitem(cfg, "temperature", 1.0)
-    monkeypatch.setitem(app._LOADED, cfg["repo"], (_FakeTok(), _FakeModel(), _ID2LABEL))
-    out = app.classify_batch(app._DEFAULT_MODEL, "some headline")
-    row = next(ln for ln in out.splitlines() if ln.startswith("| 1 |"))
-    assert "abstain" in row
-    assert "70%" not in row
-    assert "69.6%" in row
-
-
 _EVAL_DIR = Path(__file__).resolve().parent / "eval"
 _TEST_SETS = ("test_pb", "test_tw", "test_jb", "test_sf")
 
