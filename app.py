@@ -103,11 +103,14 @@ def _pct(p):
 def _input_notes(text: str, n_content_tokens: int) -> tuple[bool, list[str]]:
     words = text.split()
     chars = "".join(words)
-    # Digits count as text: numeric finance lines ("10-year yield at 1.812%") must
-    # pass. On the tuned sets this rule flags no test row and 1 validation row.
+    # Digits count as text: numeric finance lines ("10-year yield at 1.812%") must pass.
+    # URLs are common and in-domain in finance tweets/headlines, so a long URL token must
+    # not trip the long-token guard (which previously abstained on any word > 30 chars);
+    # the "flags no test row / 1 validation row" figure predates this URL exception.
+    non_url_words = [w for w in words if not w.lower().startswith(("http://", "https://", "www."))]
     non_text = (
         sum(c.isalnum() for c in chars) * 2 < len(chars)
-        or any(len(word) > 30 for word in words)
+        or any(len(word) > 30 for word in non_url_words)
         or (len(words) >= 8 and len(set(words)) * 5 < len(words))
     )
     notes = []
