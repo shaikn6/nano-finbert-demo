@@ -1,6 +1,4 @@
-**Source:** this Space's own repository is the source of truth for this code. The GitHub
-copy (github.com/shaikn6/nano-finbert-demo) is behind it: it has no `eval/` or `frozen/`
-folder, and its CI does not test this code.
+**Source:** github.com/shaikn6/nano-finbert-demo · **Live demo:** [9mark9/nano-finbert-demo](https://huggingface.co/spaces/9mark9/nano-finbert-demo)
 
 # Financial sentiment: FinBERT small vs large
 
