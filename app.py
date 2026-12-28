@@ -32,6 +32,7 @@ if TYPE_CHECKING:
 # --- Shared decision knobs ---
 _MAX_TOKENS = 256
 _MAX_CHARS = 4000  # hard input cap to keep latency bounded and block abuse
+_MAX_BATCH_CHARS = 40_000  # total paste cap for the Batch tab (the 100-row cap bounds model work)
 # Below this top-class probability the UI abstains instead of forcing a label.
 # See eval/results.json for per-set coverage at this threshold.
 _ABSTAIN_THRESHOLD = 0.70
@@ -81,8 +82,12 @@ def _load(choice: str) -> tuple:
         if repo not in _LOADED:
             from transformers import AutoModelForSequenceClassification, AutoTokenizer
 
-            tok = AutoTokenizer.from_pretrained(repo, revision=revision)
-            mdl = AutoModelForSequenceClassification.from_pretrained(repo, revision=revision)
+            try:
+                tok = AutoTokenizer.from_pretrained(repo, revision=revision)
+                mdl = AutoModelForSequenceClassification.from_pretrained(repo, revision=revision)
+            except Exception as exc:  # network / HF outage / bad revision — give a clean message
+                import gradio as gr
+                raise gr.Error(f"Could not load model '{repo}' — the download failed. Try again shortly.") from exc
             mdl.eval()
             id2label = {i: mdl.config.id2label[i].lower() for i in mdl.config.id2label}
             _LOADED[repo] = (tok, mdl, id2label)
@@ -223,6 +228,8 @@ def classify_batch(choice: str, text: str) -> str:
     keeping the calibrated abstain. Blank lines are skipped."""
     if choice not in _MODELS:
         return _unknown_model(choice)
+    if text and len(text) > _MAX_BATCH_CHARS:
+        return f"_Batch input too large (over {_MAX_BATCH_CHARS:,} characters). Trim it and try again._"
     lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
     if not lines:
         return "_No input. Enter one headline per line._"
@@ -349,6 +356,11 @@ The UI **abstains** below 70% top-class confidence, or when the input
 does not look like ordinary text, rather than force a label. English only; labels
 one sentence's tone — not price prediction, not investment advice.
 
+⚠️ MiniLM keys on sentiment words, so it can mislabel **improvement-phrased declines**
+("losses narrowed", "costs fell", "smaller drop than feared") as positive/negative by
+the surface word rather than the direction — prefer **DeBERTa-large** when the phrasing
+is directional.
+
 *Built from the educational from-scratch project at
 [github.com/shaikn6/nano-finbert](https://github.com/shaikn6/nano-finbert).*
 """
@@ -384,6 +396,7 @@ def build_demo():
         with gr.Tab("Batch"):
             batch_in = gr.Textbox(
                 lines=8,
+                max_length=_MAX_BATCH_CHARS,
                 label="One headline per line",
                 placeholder="Record profit beats estimates\nShares plunge on loss warning\nBoard meets Thursday to review report",
             )
